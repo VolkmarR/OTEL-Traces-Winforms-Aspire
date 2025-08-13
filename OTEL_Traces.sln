@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OTEL_Traces", "OTEL_Traces\OTEL_Traces.csproj", "{F51812FD-87D6-4A82-B3E5-6E49C3A66AC7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Docker", "Docker", "{3A4D4016-1511-4801-BC67-323493894513}"
+	ProjectSection(SolutionItems) = preProject
+		docker-compose.yaml = docker-compose.yaml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F51812FD-87D6-4A82-B3E5-6E49C3A66AC7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F51812FD-87D6-4A82-B3E5-6E49C3A66AC7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F51812FD-87D6-4A82-B3E5-6E49C3A66AC7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F51812FD-87D6-4A82-B3E5-6E49C3A66AC7}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
